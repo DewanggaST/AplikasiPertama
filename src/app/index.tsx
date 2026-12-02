@@ -1,20 +1,16 @@
 import { useState } from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Link } from 'expo-router';
 
 export default function HomeScreen() {
   const [hitungan, setHitungan] = useState(0);
 
   return (
     <View style={styles.container}>
-      <Text style={styles.judul}>Halo, Ini Aplikasi Pertamaku!</Text>
-      <Text style={styles.angka}>{hitungan}</Text>
-
-      <TouchableOpacity 
-        style={styles.tombol} 
-        onPress={() => setHitungan(hitungan + 1)}
-      >
-        <Text style={styles.teksTombol}>Tambah Angka</Text>
-      </TouchableOpacity>
+      <Text style={styles.judul}>Home Screen</Text>
+      <Link href="/about" style={styles.tombol}>
+      Go to About  
+      </Link>
     </View>
   );
 }
@@ -24,13 +20,13 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: '#f5f5f5',
+    backgroundColor: '#1d6f20',
   },
   judul: {
     fontSize: 20,
     fontWeight: 'bold',
     marginBottom: 20,
-    color: '#333',
+    color: '#6b6b6b',
   },
   angka: {
     fontSize: 48,
