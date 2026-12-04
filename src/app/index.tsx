@@ -37,6 +37,7 @@ const styles = StyleSheet.create({
   tombol: {
     backgroundColor: '#007AFF',
     paddingVertical: 12,
+    textDecorationLine: 'none',
     paddingHorizontal: 24,
     borderRadius: 8,
   },
